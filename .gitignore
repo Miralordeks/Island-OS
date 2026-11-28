@@ -9,3 +9,7 @@
 !.github/
 !.github/ISSUE_TEMPLATE/
 !.github/ISSUE_TEMPLATE/*.yml
+
+!island-os.png
+
+!screenshot-*.png
